@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="C:\Users\Lera\Desktop\магазин косметики\image\icon.jpg">
+    <title>Корзина</title>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Aethel<span>beauty</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="registration.html">Регистрация</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="cart-page">
+        <h2>Ваша корзина</h2>
+        
+        <div id="cartItems">
+            <p class="empty">Корзина пустая</p>
+        </div>
+        
+        <div id="orderForm" style="display:none;">
+            <h3>Оформление заказа</h3>
+            
+            <div class="form-group">
+                <label>Ваше имя</label>
+                <input type="text" id="orderName" placeholder="Как вас зовут">
+            </div>
+            
+            <div class="form-group">
+                <label>Телефон</label>
+                <input type="tel" id="orderPhone" placeholder="+7 (999) 999-99-99">
+            </div>
+            
+            <div class="form-group">
+                <label>Адрес доставки</label>
+                <input type="text" id="orderAddress" placeholder="Куда доставить">
+            </div>
+            
+            <div class="order-total">
+                <p>Итого: <span id="totalPrice">0</span> ₽</p>
+            </div>
+            
+            <button id="placeOrderBtn" class="order-btn">Оформить заказ</button>
+        </div>
+        
+        <a href="index.html" class="back-link">← Вернуться к покупкам</a>
+    </div>
+
+    
+
+    <script src="order.js"></script>
+</body>
+</html>
